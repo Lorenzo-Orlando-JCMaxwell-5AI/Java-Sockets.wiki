@@ -1,3 +1,3 @@
 Welcome to the Java-Sockets wiki!
 
-Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded ma per ora mostra solo all' utente che richiede di conoscere la lista degli utenti il proprio nome.
+Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded, che permette poi successivamente di stampare i nomi dei client connessi tramite il comando !listautenti.
