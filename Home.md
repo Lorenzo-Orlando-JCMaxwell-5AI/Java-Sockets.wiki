@@ -10,10 +10,16 @@ Questo software è sviluppato con l'obbiettivo di creare un programma che usando
 2. Al primo accesso il server richiederà di inserire il nickname dell'utente per salvarlo in una lista;
 3. Il server accetta più utenti diversi sullo stesso computer e ovviamente anche da altri pc;
 4. Utilizzo di una lista per migliorare la gestione dello spazio di memoria per il salvataggio del nickname degli utenti;
-5. tramite  il comando !listautenti l'utente può visualizzare tutti gli utenti connessi al server;
-6. Il server memorizza il client tramite: ip address, porta, porta locale.
+5. tramite il comando !clientlist l'utente può visualizzare tutti gli utenti connessi al server;
+6. tramite il comando !exit l'utente può uscire;
+7. Il server memorizza il client tramite: ip address, porta, porta locale.
 
-Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded, che permette poi successivamente di stampare i nomi dei client connessi tramite il comando !listautenti.
+Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata nel ServerTestoMultithreaded, che permette poi successivamente di stampare i nomi dei client connessi tramite il comando !clientlist.
+
+##Lista dei file utilizzati
+
+
+
 
 ##Licenza : Open Source
 
