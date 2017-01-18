@@ -4,7 +4,7 @@
 
 Questo software è sviluppato con l'obbiettivo di creare un programma che usando i socket consenta la comunicazione tra un client e un server.
 
-##Caratteristiche
+##Specifiche
 
 1. Software sviluppato in linguaggio Java;
 2. Al primo accesso il server richiederà di inserire il nickname dell'utente per salvarlo in una lista;
