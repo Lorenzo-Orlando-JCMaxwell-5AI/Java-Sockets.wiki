@@ -23,8 +23,8 @@ Per salvare i nickname degli utenti connessi abbiamo utilizzato una lista creata
  -SocketWorker.java ---> Questo file rappresenta tutte le funzioni del programma descritte sopra.
 
 ###Client :
- -ClientTesto.java ---> Verifica la correttezza dei parametri inseriti (indirizzo ip e numero di porta) e cerca di                                                    
-                        stabilire una connessione con il server.
+ -ClientTesto.java ---> Verifica la correttezza dei parametri inseriti (indirizzo ip e numero di porta) e cerca di        
+                        stabilire una connessione con il server. 
 ***
 
  -Listener.java ---> Cerca di connettersi al Socket e scrive il testo ricevuto dal server sul terminale.
